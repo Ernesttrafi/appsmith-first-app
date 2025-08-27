@@ -1,0 +1,5 @@
+SELECT * FROM public."users" 
+Where gender ILIKE '{{GenderSelection.selectedOptionValue}}' and country ILIKE '%{{CountrySearch.text}}%'
+ORDER BY id
+OFFSET {{Users.pageOffSet}}
+LIMIT {{Users.pageSize}};

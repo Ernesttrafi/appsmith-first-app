@@ -1,0 +1,2 @@
+SELECT COUNT (*) FROM public."users"
+WHERE gender ILIKE '{{GenderSelection.selectedOptionValue}}%' AND country ILIKE '%{{CountrySearch.text}}%'

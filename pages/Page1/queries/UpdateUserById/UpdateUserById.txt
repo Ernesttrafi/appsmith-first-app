@@ -1,0 +1,6 @@
+UPDATE public."users" SET
+	"gender" = '{{UpdateDataForm.formData.gender}}',
+	"email" = '{{UpdateDataForm.formData.email}}',
+	"name" = '{{UpdateDataForm.formData.name}}'
+WHERE id = {{Users.selectedRow.id}};
+	

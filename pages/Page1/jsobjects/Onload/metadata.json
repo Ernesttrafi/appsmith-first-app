@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "68adb49e456b272fd713dae3_4e5d3f81-2b2f-454b-a9e7-40b98429c34b",
+  "id": "Page1_Onload",
+  "unpublishedCollection": {
+    "name": "Onload",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+SELECT DISTINCT gender 
+FROM public."users"
+WHERE gender <> '';

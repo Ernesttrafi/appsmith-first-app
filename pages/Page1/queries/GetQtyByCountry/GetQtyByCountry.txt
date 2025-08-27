@@ -1,0 +1,3 @@
+SELECT DISTINCT country, COUNT(*) FROM public."users" 
+WHERE country <> ''
+GROUP BY country;
